@@ -1,4 +1,4 @@
-Cthripsos can calculate chromothripsis based on scDNA-seq CNV data.
+Cthripsos can calculate chromothripsis (CT) based on scDNA-seq CNV data.
 
 The input consists in a matrix containing the CNV profiles for the single cells in the dataset. The matrix is formatted such as the rows correspond to the genomic bins and columns correspond to cells. 
 
@@ -8,22 +8,15 @@ The input consists in a matrix containing the CNV profiles for the single cells 
 
 `dim(Segments_Matrix)`
 
-# Cluster annotation
-clusters <-read.table("/Users/parra/Desktop/StegleGroup/Meduloblastoma/STP-Nuclei.txt", sep = "\t", stringsAsFactors = F, header = T)
-clusters[,"cell_id"]<-paste0("X",clusters[,"cell_id"])
+We generate the CThripsos object which will store the cnv information for each cell as well as the metadata that consists in the genomic bins information as well as the cell ids. 
 
-# We subselect only the cells that are present in the annotated clusters
-Segments_Matrix<-Segments_Matrix[,clusters[,"cell_id"]]
-dim(Segments_Matrix)
+`CThripsosObject<-CreateCThripsosObject(Segments_Matrix)`
 
-Segments_Matrix<- SortMatrixChrsNumerically(Segments_Matrix)
+We have to define 3 variables that will be used to score CT across the CNV profiles of single cells.
+`window_length <-50000000`
 
-# We create metadata objects and store the CNV matrix in a CThripsos object
-CThripsosObject<-CreateCThripsosObject(Segments_Matrix)
-# rm(Segments_Matrix)
+`min_cnv_changes=10`
 
-window_length <-50000000
-min_cnv_changes=10
-min_consec_cnvs <- 1
+`min_consec_cnvs <- 1`
 
-CThripsosObject<-Calculate_CT_Cells(CThripsosObject, window_length, min_cnv_changes, min_consec_cnvs)
+`CThripsosObject<-Calculate_CT_Cells(CThripsosObject, window_length, min_cnv_changes, min_consec_cnvs)`
