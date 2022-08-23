@@ -1,4 +1,4 @@
-Cthripsos can calculate chromothripsis (CT) based on scDNA-seq CNV data.
+# Cthripsos can calculate chromothripsis (CT) based on scDNA-seq CNV data.
 
 The input consists in a matrix containing the CNV profiles for the single cells in the dataset. The matrix is formatted such as the rows correspond to the genomic bins and columns correspond to cells. 
 
@@ -21,3 +21,9 @@ We have to define 3 variables that will be used to score CT across the CNV profi
 `min_consec_cnvs <- 1`
 
 `CThripsosObject<-Calculate_CT_Cells(CThripsosObject, window_length, min_cnv_changes, min_consec_cnvs)`
+
+# Results
+
+CThripsos generate different outputs based on the CNV profiles of single cells that can be found inside of the following data structure: 
+
+`CThripsosObject$CTData`
