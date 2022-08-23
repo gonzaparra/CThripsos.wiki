@@ -38,9 +38,13 @@ cell_id cluster
 
 6 Pellman_RPE.1_365       3
 
+We call the function that will create the metacells according to the cluster assignments and will store them inside of the CThripsos object:
 
 `CThripsosObject<-CreateMetacells(CThripsosObject, CellsClusters)`
 
+Finally, we can calculate CT on the metacells:
+
 `CThripsosObject<-Calculate_CT_Metacells(CThripsosObject, window_length, min_cnv_changes, min_consec_cnvs)`
 
+We can visualise the CT scoring across the genome for each metacell by using the following function:
 `plot_MetacellsCT(CThripsosObject)`
