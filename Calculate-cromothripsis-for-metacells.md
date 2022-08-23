@@ -5,13 +5,14 @@ We make use of the concept of metacells in order to decrease the effect of noise
 
 
 `head(CellsClusters)`
-cell_id cluster
-1  Pellman_RPE.1_53       1
-2 Pellman_RPE.1_435       1
-3 Pellman_RPE.1_603       1
-4 Pellman_RPE.1_555       1
-5 Pellman_RPE.1_223       1
-6 Pellman_RPE.1_365       1
+
+`cell_id cluster`
+`1  Pellman_RPE.1_53       1`
+`2 Pellman_RPE.1_435       1`
+`3 Pellman_RPE.1_603       1`
+`4 Pellman_RPE.1_555       1`
+`5 Pellman_RPE.1_223       1`
+`6 Pellman_RPE.1_365       1`
 
 CThripsosObject<-CreateMetacells(CThripsosObject, CellsClusters)
 
