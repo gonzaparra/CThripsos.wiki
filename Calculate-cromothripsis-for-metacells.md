@@ -7,9 +7,11 @@ The first part of the code is the same as for single cells:
 `library(CThripsos)`
 
 We read the data
+
 `Segments_Matrix <- read.table("matrix.txt", sep = "\t", stringsAsFactors = F, header = T, row.names = 1)`
 
 We create metadata objects and store the CNV matrix in a CThripsos object
+
 `CThripsosObject<-CreateCThripsosObject(Segments_Matrix)`
 
 `window_length <-50000000`
