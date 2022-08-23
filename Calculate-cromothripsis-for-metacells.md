@@ -36,8 +36,8 @@ We read the cluster assignments or generate a table with the following informati
 `6 Pellman_RPE.1_365       3`
 
 
-CThripsosObject<-CreateMetacells(CThripsosObject, CellsClusters)
+`CThripsosObject<-CreateMetacells(CThripsosObject, CellsClusters)`
 
-CThripsosObject<-Calculate_CT_Metacells(CThripsosObject, window_length, min_cnv_changes, min_consec_cnvs)
+`CThripsosObject<-Calculate_CT_Metacells(CThripsosObject, window_length, min_cnv_changes, min_consec_cnvs)`
 
-plot_MetacellsCT(CThripsosObject)
+`plot_MetacellsCT(CThripsosObject)`
