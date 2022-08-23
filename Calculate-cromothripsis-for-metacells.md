@@ -24,18 +24,19 @@ We read the cluster assignments or generate a table with the following informati
 
 `head(CellsClusters)`
 
-`cell_id cluster`
-`1  Pellman_RPE.1_53       1`
+cell_id cluster
 
-`2 Pellman_RPE.1_435       1`
+1  Pellman_RPE.1_53       1
 
-`3 Pellman_RPE.1_603       2`
+2 Pellman_RPE.1_435       1
 
-`4 Pellman_RPE.1_555       2`
+3 Pellman_RPE.1_603       2
 
-`5 Pellman_RPE.1_223       3`
+4 Pellman_RPE.1_555       2
 
-`6 Pellman_RPE.1_365       3`
+5 Pellman_RPE.1_223       3
+
+6 Pellman_RPE.1_365       3
 
 
 `CThripsosObject<-CreateMetacells(CThripsosObject, CellsClusters)`
