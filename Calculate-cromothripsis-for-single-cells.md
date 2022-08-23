@@ -13,6 +13,7 @@ We generate the CThripsos object which will store the cnv information for each c
 `CThripsosObject<-CreateCThripsosObject(Segments_Matrix)`
 
 We have to define 3 variables that will be used to score CT across the CNV profiles of single cells.
+
 `window_length <-50000000`
 
 `min_cnv_changes=10`
