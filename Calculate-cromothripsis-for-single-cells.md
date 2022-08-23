@@ -24,6 +24,6 @@ We have to define 3 variables that will be used to score CT across the CNV profi
 
 # Results
 
-CThripsos generate different outputs based on the CNV profiles of single cells that can be found inside of the following data structure: 
+CThripsos generates different outputs based on the CNV profiles of single cells that can be found inside of the following data structure: 
 
 `CThripsosObject$CTData`
